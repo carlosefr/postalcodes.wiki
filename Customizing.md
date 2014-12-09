@@ -15,7 +15,7 @@ There is really no need to customize the background image from scratch if you st
 
   * [template-1280x768.png](https://github.com/carlosefr/postalcodes/blob/master/graphics/template-1280x768.png?raw=true) - The same image as [template-1280x768.pdn](https://github.com/carlosefr/postalcodes/blob/master/graphics/template-1280x768.pdn?raw=true), but flattened into transparent PNG format. It doesn't have any layers, but can be used on every platform.
 
-![transparent.png](http://www.carlos-rodrigues.com/projects/postalcodes/transparent.png)
+![transparent.png](http://cloud.carlos-rodrigues.com/projects/postalcodes/transparent.png)
 
 The pieces that compose some of these templates are also available in the source repository. These are larger resolution images, all of them sourced from Wikipedia.
 
@@ -23,7 +23,7 @@ The pieces that compose some of these templates are also available in the source
 
 If you have your own graphics for the maps and wish to use those instead of using one of the template files above, launch the application and press "t". A template screenshot will be written to the current folder. This includes all the postal codes' positions and map regions (mainland and islands), which makes it easier to align your graphics with the points on the map.
 
-![template.png](http://www.carlos-rodrigues.com/projects/postalcodes/template.png)
+![template.png](http://cloud.carlos-rodrigues.com/projects/postalcodes/template.png)
 
 ## Screen Size
 
@@ -53,7 +53,7 @@ The "inner_marker" and "outer_marker" colors are also used for the spinning circ
 
 ## Snow
 
-![snow.png](http://www.carlos-rodrigues.com/projects/postalcodes/snow.png)
+![snow.png](http://cloud.carlos-rodrigues.com/projects/postalcodes/snow.png)
 
 It is possible to customize the application for christmas/winter time by activating snow fall. This can be done by pressing 's' while the application is running.
 
